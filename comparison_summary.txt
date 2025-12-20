@@ -1,0 +1,6 @@
+MODEL COMPARISON SUMMARY
+========================
+CNN Accuracy: 0.8821
+EfficientNet Accuracy: 0.9512
+CNN F1 Score: 0.8782
+EfficientNet F1 Score: 0.9507

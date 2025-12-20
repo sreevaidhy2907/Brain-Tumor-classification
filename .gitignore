@@ -1,0 +1,43 @@
+---
+
+## 🚫 `.gitignore`
+
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# TensorFlow / Keras models
+*.h5
+*.keras
+
+# Training outputs
+model_comparison_outputs/
+*.pkl
+
+# Dataset (usually too large for GitHub)
+dataset/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
